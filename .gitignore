@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Pipeline outputs & logs
+data/
+logs/
+*.parquet
+*.json
+
+# Power BI temporary / lock files
+*.pbix
+*.pbix.tmp
+*.pbids.tmp
+*~
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
