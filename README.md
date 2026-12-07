@@ -1,8 +1,8 @@
 # Lakehouse-tyylinen dataputki ja Power BI -raportti
 
-Tämän vapaa-ajalla toteutetun projektin tavoitteena oli rakentaa Bronze-Silver-Gold -tyylinen dataputki käyttäen julkista säädataa (Open-Meteo) ja mallintaa tulokset Power BI -analytiikkaa varten.
+Tämän vapaa-ajalla toteutetun projektin tavoitteena oli rakentaa Bronze-Silver-Gold-tyylinen dataputki käyttäen julkista säädataa (Open-Meteo) ja mallintaa tulokset Power BI -analytiikkaa varten.
 
-Tavoiteena oli oppia lisää Lakehouse-tyylisistä dataratkaisuista ja Medallion-arkkitehtuurista lokaalisti ja ilmaiseksi, sekä kerrata ja kehittää omaa Power BI -osaamista.
+Tavoitteena oli oppia lisää Lakehouse-tyylisistä dataratkaisuista ja Medallion-arkkitehtuurista lokaalisti ja ilmaiseksi, sekä kerrata ja kehittää omaa Power BI -osaamista.
 
 ## Arkkitehtuuri
 
